@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/4eaacfa3-3731-4131-8c1c-0c41dc068011?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # VCU Pilot (STM32H563) - prototype
 
 Prototype control board for the TUCN Racing Team solar car, designed in KiCad 10.
