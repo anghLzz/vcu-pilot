@@ -1,0 +1,1 @@
+  (lib (name "My_library")(type "KiCad")(uri "${KIPRJMOD}/My_library/My_library.kicad_sym")(options "")(descr "Adom wiki cloud library"))
